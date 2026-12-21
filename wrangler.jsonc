@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "agy-family-db",
-      "database_id": "a4d444fd-cdab-4d85-80c0-94fd48b389f0",
+      "database_id": "ea87f7fa-f0de-479d-8c63-17dea3d33180",
       "migrations_dir": "packages/worker/migrations"
     }
   ],
